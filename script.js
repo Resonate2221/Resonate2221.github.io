@@ -9,7 +9,7 @@ const chinese = {
   emailMe:'邮件联系',viewResearch:'了解我的研究',portraitCaption:'本科生',
   interestsLabel:'研究兴趣',interest1:'具身智能',interest2:'多模态学习',interest3:'可靠智能体',
   researchKicker:'正在探索的问题',researchTitle:'精选科研经历',researchIntro:'从视觉表征学习出发，探索智能系统如何在真实世界中做出可靠决策。',
-  cofirst:'共同第一作者',navStatus:'研究稿件',
+  cofirst:'共同第一作者',navStatus:'研究稿件',projectPage:'项目主页',
   navSummary:'RepresentNav 从互补的视觉编码器中学习面向任务的表征空间，并在行动前预测未来表征，将视觉感知与潜在世界建模相结合。',
   secondAuthor:'第二作者',
   formalSummary:'将智能体流程转化为带有结构化动作、生命周期钩子和显式状态的可执行技能，让长程任务的流程约束更可靠，并减少 token 消耗。',
